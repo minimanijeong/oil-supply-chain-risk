@@ -275,8 +275,7 @@ nav {
     </div>
   </div>
   <div class="header-meta">
-    <div class="live-badge"><div class="live-dot"></div>LIVE</div>
-    <div class="clock" id="clock"></div>
+    <div class="clock">2026년 6월 분석 기준 · SEC 10-K + 뉴스 52건</div>
   </div>
 </header>
 
@@ -581,11 +580,7 @@ function switchTab(id,btn){
 }
 
 // ══ 시계 ══
-function tick(){
-  document.getElementById('clock').textContent =
-    new Date().toISOString().replace('T',' ').slice(0,19)+' UTC';
-}
-tick(); setInterval(tick,1000);
+
 
 // ══ 리스크 바 ══
 function renderBars(){
